@@ -1,0 +1,4 @@
+flask
+openpyxl
+scikit-learn
+torch
